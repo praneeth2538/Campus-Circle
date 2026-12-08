@@ -1,0 +1,91 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String
+  role      String
+  password  String
+  college   String?
+  avatar    String?
+  createdAt DateTime @default(now())
+}
+
+model College {
+  id   String @id @default(cuid())
+  name String
+  city String
+}
+
+model Restaurant {
+  id              String @id @default(cuid())
+  name            String
+  cuisine         String
+  rating          Float
+  deliveryMinutes Int
+  image           String
+  status          String @default("AVAILABLE")
+}
+
+model MenuItem {
+  id           String  @id @default(cuid())
+  restaurantId String
+  name         String
+  description  String
+  price        Int
+  veg          Boolean
+  category     String
+  image        String
+  available    Boolean @default(true)
+}
+
+model GroupRoom {
+  id           String   @id @default(cuid())
+  code         String   @unique
+  name         String
+  restaurantId String
+  hostId       String
+  status       String   @default("OPEN")
+  budget       Int?
+  createdAt    DateTime @default(now())
+}
+
+model GroupParticipant {
+  id       String   @id @default(cuid())
+  roomId   String
+  userId   String
+  joinedAt DateTime @default(now())
+}
+
+model CartItem {
+  id       String @id @default(cuid())
+  roomId   String
+  userId   String
+  itemId   String
+  quantity Int
+}
+
+model Order {
+  id           String   @id @default(cuid())
+  roomId       String
+  restaurantId String
+  status       String
+  total        Int
+  createdAt    DateTime @default(now())
+}
+
+model SurveyResponse {
+  id        String   @id @default(cuid())
+  source    String
+  frequency String
+  painPoint String
+  interest  String
+  createdAt DateTime @default(now())
+}

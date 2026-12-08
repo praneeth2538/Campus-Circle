@@ -1,0 +1,357 @@
+{
+  "rooms": [
+    {
+      "id": "room-demo",
+      "code": "NXT240",
+      "name": "BVRIT Late Lunch",
+      "restaurantId": "r1",
+      "hostId": "u1",
+      "status": "CHECKED_OUT",
+      "budget": 900,
+      "participants": [
+        {
+          "id": "u1",
+          "name": "Aarav Mehta"
+        },
+        {
+          "id": "u2",
+          "name": "Meera Rao"
+        }
+      ],
+      "cart": [
+        {
+          "userId": "u1",
+          "name": "Aarav Mehta",
+          "itemId": "r1-m0",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "room-W59DWC",
+      "code": "W59DWC",
+      "name": "QA Group",
+      "restaurantId": "r1",
+      "budget": 900,
+      "hostId": "u1",
+      "status": "CHECKED_OUT",
+      "participants": [
+        {
+          "id": "u1",
+          "name": "Aarav Mehta"
+        },
+        {
+          "id": "u2",
+          "name": "Meera Rao"
+        }
+      ],
+      "cart": [
+        {
+          "userId": "u1",
+          "name": "Aarav Mehta",
+          "itemId": "r1-m0",
+          "quantity": 1
+        },
+        {
+          "userId": "u2",
+          "name": "Meera Rao",
+          "itemId": "r1-m1",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "room-DBG7FQ",
+      "code": "DBG7FQ",
+      "name": "Split QA",
+      "restaurantId": "r1",
+      "budget": 900,
+      "hostId": "u1",
+      "status": "CHECKED_OUT",
+      "participants": [
+        {
+          "id": "u1",
+          "name": "Aarav Mehta"
+        },
+        {
+          "id": "u2",
+          "name": "Meera Rao"
+        }
+      ],
+      "cart": [
+        {
+          "userId": "u1",
+          "name": "Aarav Mehta",
+          "itemId": "r1-m0",
+          "quantity": 1
+        },
+        {
+          "userId": "u2",
+          "name": "Meera Rao",
+          "itemId": "r1-m1",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "room-VPNOOJ",
+      "code": "VPNOOJ",
+      "name": "Host QA",
+      "restaurantId": "r1",
+      "budget": 900,
+      "hostId": "u1",
+      "status": "CHECKED_OUT",
+      "participants": [
+        {
+          "id": "u1",
+          "name": "Aarav Mehta"
+        },
+        {
+          "id": "u2",
+          "name": "Meera Rao"
+        }
+      ],
+      "cart": [
+        {
+          "userId": "u1",
+          "name": "Aarav Mehta",
+          "itemId": "r1-m0",
+          "quantity": 1
+        },
+        {
+          "userId": "u2",
+          "name": "Meera Rao",
+          "itemId": "r1-m1",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "room-6SWZPK",
+      "code": "6SWZPK",
+      "name": "Socket QA",
+      "restaurantId": "r1",
+      "budget": 900,
+      "hostId": "u1",
+      "status": "OPEN",
+      "participants": [
+        {
+          "id": "u1",
+          "name": "Aarav Mehta"
+        },
+        {
+          "id": "u2",
+          "name": "Meera Rao"
+        }
+      ],
+      "cart": [
+        {
+          "userId": "u1",
+          "name": "Aarav Mehta",
+          "itemId": "r1-m0",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "room-9CVPP7",
+      "code": "9CVPP7",
+      "name": "ff",
+      "restaurantId": "r3",
+      "budget": 900,
+      "hostId": "u1",
+      "status": "OPEN",
+      "participants": [
+        {
+          "id": "u1",
+          "name": "Aarav Mehta"
+        }
+      ],
+      "cart": []
+    },
+    {
+      "id": "room-LWXDZ9",
+      "code": "LWXDZ9",
+      "name": "BVRIT lunch circle",
+      "restaurantId": "r3",
+      "budget": 900,
+      "hostId": "u1",
+      "status": "OPEN",
+      "participants": [
+        {
+          "id": "u1",
+          "name": "Aarav Mehta"
+        }
+      ],
+      "cart": [
+        {
+          "userId": "u1",
+          "name": "Aarav Mehta",
+          "itemId": "r3-m0",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "CC-10435",
+      "roomId": "room-demo",
+      "restaurantId": "r1",
+      "status": "Preparing food",
+      "total": 238,
+      "participants": 2,
+      "createdAt": "2026-12-08T12:49:32.924Z",
+      "paymentMode": "Individual split",
+      "splits": [
+        {
+          "userId": "u1",
+          "name": "Aarav Mehta",
+          "amount": 214,
+          "status": "PAID_SIMULATED"
+        },
+        {
+          "userId": "u2",
+          "name": "Meera Rao",
+          "amount": 24,
+          "status": "PAID_SIMULATED"
+        }
+      ],
+      "simulated": true
+    },
+    {
+      "id": "CC-10434",
+      "roomId": "room-VPNOOJ",
+      "restaurantId": "r1",
+      "status": "Order placed",
+      "total": 487,
+      "participants": 2,
+      "createdAt": "2026-12-08T12:47:20.686Z",
+      "paymentMode": "Host pays",
+      "splits": [
+        {
+          "userId": "u1",
+          "name": "Aarav Mehta",
+          "amount": 487,
+          "status": "PAID_SIMULATED"
+        },
+        {
+          "userId": "u2",
+          "name": "Meera Rao",
+          "amount": 0,
+          "status": "PAID_SIMULATED"
+        }
+      ],
+      "simulated": true
+    },
+    {
+      "id": "CC-10433",
+      "roomId": "room-DBG7FQ",
+      "restaurantId": "r1",
+      "status": "Order placed",
+      "total": 487,
+      "participants": 2,
+      "createdAt": "2026-12-08T12:47:09.226Z",
+      "paymentMode": "Host pays",
+      "splits": [
+        {
+          "userId": "u1",
+          "name": "Aarav Mehta",
+          "amount": 487,
+          "status": "PAID_SIMULATED"
+        },
+        {
+          "userId": "u2",
+          "name": "Meera Rao",
+          "amount": 0,
+          "status": "PAID_SIMULATED"
+        }
+      ],
+      "simulated": true
+    },
+    {
+      "id": "CC-10432",
+      "roomId": "room-DBG7FQ",
+      "restaurantId": "r1",
+      "status": "Order placed",
+      "total": 487,
+      "participants": 2,
+      "createdAt": "2026-12-08T12:47:09.224Z",
+      "paymentMode": "Equal split",
+      "splits": [
+        {
+          "userId": "u1",
+          "name": "Aarav Mehta",
+          "amount": 244,
+          "status": "PAID_SIMULATED"
+        },
+        {
+          "userId": "u2",
+          "name": "Meera Rao",
+          "amount": 243,
+          "status": "PAID_SIMULATED"
+        }
+      ],
+      "simulated": true
+    },
+    {
+      "id": "CC-10431",
+      "roomId": "room-DBG7FQ",
+      "restaurantId": "r1",
+      "status": "Order placed",
+      "total": 487,
+      "participants": 2,
+      "createdAt": "2026-12-08T12:47:09.222Z",
+      "paymentMode": "Individual split",
+      "splits": [
+        {
+          "userId": "u1",
+          "name": "Aarav Mehta",
+          "amount": 214,
+          "status": "PAID_SIMULATED"
+        },
+        {
+          "userId": "u2",
+          "name": "Meera Rao",
+          "amount": 273,
+          "status": "PAID_SIMULATED"
+        }
+      ],
+      "simulated": true
+    },
+    {
+      "id": "CC-10430",
+      "roomId": "room-W59DWC",
+      "restaurantId": "r1",
+      "status": "Restaurant accepted",
+      "total": 487,
+      "participants": 2,
+      "createdAt": "2026-12-08T12:45:35.644Z",
+      "paymentMode": "Equal split",
+      "splits": [
+        {
+          "userId": "u1",
+          "name": "Aarav Mehta",
+          "amount": 244,
+          "status": "PAID_SIMULATED"
+        },
+        {
+          "userId": "u2",
+          "name": "Meera Rao",
+          "amount": 243,
+          "status": "PAID_SIMULATED"
+        }
+      ],
+      "simulated": true
+    },
+    {
+      "id": "CC-10428",
+      "roomId": "room-demo",
+      "restaurantId": "r1",
+      "status": "Preparing food",
+      "total": 927,
+      "participants": 3,
+      "createdAt": "2026-12-08T12:45:12.967Z"
+    }
+  ]
+}
